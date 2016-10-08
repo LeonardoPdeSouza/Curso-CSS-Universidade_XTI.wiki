@@ -2,56 +2,58 @@
 
 ## Curso aborda os seguintes temas:
 
-01 - Introdução
+001 - Introdução
 
-02 - Sintaxe
+002 - Sintaxe
 
-03 - Utilização Inline, Incorporado e Externo
+003 - Utilização Inline, Incorporado e Externo
 
-04 - Seletores Simples
+004 - Seletores Simples
 
-05 - Seletores Compostos
+005 - Seletores Compostos
 
-06 - Pseudo Seletores 
+006 - Pseudo Seletores 
 
-07 - Efeito Cascata e Herança
+007 - Efeito Cascata e Herança
 
-08 - BoxModel
+008 - BoxModel
 
-09 - Medidas Absolutas e Relativas
+009 - Medidas Absolutas e Relativas
 
-10 - Textos Fontes
+010 - Textos Fontes
 
-11 - Textos Espaçamento e Alinhamento
+011 - Textos Espaçamento e Alinhamento
 
-12 - Textos Decoração
+012 - Textos Decoração
 
-13 - Background
-14 - Estilização de Cabeçalhos
+013 - Background
 
-15 - Estilização de Links
+014 - Estilização de Cabeçalhos
 
-16 - Estilização de Listas
+015 - Estilização de Links
 
-17 - Menu DropDown com jQuery 
-18 - Posicionamento Fluxo Normal
+016 - Estilização de Listas
 
-19 - Posicionamento Float
+017 - Menu DropDown com jQuery 
 
-20 - Posicionamento Absoluto
+018 - Posicionamento Fluxo Normal
 
-21 - Posicionamento Z Index
+019 - Posicionamento Float
 
-22 - Layout Introdução Tableless 
+020 - Posicionamento Absoluto
 
-23 - Layout com 2 Colunas
+021 - Posicionamento Z Index
 
-24 - Layout com 3 Colunas
+022 - Layout Introdução Tableless 
 
-25 - Menu só com CSS
+023 - Layout com 2 Colunas
 
-26 - CSS Sprite
+024 - Layout com 3 Colunas
 
-27 - Bordas Arredondadas e Sombreamento CSS 3
+025 - Menu só com CSS
 
-28 - Última Aula
+026 - CSS Sprite
+
+027 - Bordas Arredondadas e Sombreamento CSS 3
+
+028 - Última Aula
